@@ -1,0 +1,35 @@
+{
+  "name": "chandni-halls",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@astryxdesign/core": "0.7.27",
+    "@astryxdesign/theme-neutral": "0.7.27",
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/utilities": "^3.2.2",
+    "@heroicons/react": "^2.2.0",
+    "date-fns": "^4.4.0",
+    "lucide-react": "^1.94.0",
+    "next": "15.5.31",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "zod": "^3.25.76",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@astryxdesign/cli": "0.7.27",
+    "@eslint/eslintrc": "^3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.31",
+    "typescript": "^5"
+  }
+}

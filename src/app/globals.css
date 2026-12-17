@@ -1,0 +1,71 @@
+/* Brand tokens. Each location can override --accent (see LocationBrand). */
+:root {
+  --ivory: #faf8f4;
+  --surface: #ffffff;
+  --ink: #1b1b1f;
+  --muted: #6b6b76;
+  --line: #e8e4dc;
+  --accent: #c8872b;
+  --accent-ink: #1b1b1f;
+  --teal: #0f4c4a;
+  --success: #1f8a5b;
+  --warning: #b7791f;
+  --danger: #c0392b;
+  --info: #2b6cb0;
+  --radius-card: 14px;
+  --radius-input: 10px;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  background: var(--ivory);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 3px solid var(--info);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Printed production sheets and seating charts. */
+@media print {
+  .no-print,
+  nav,
+  header {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+    color: #000;
+  }
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+  }
+}
